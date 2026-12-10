@@ -1,4 +1,4 @@
-# Clustering Economies: Choosing k
+# Unsupervised Learning: Segmentation at Scale
 
 ## Objective
 
